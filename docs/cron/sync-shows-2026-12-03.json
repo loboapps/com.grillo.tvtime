@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-26",
-  "timestamp": "2026-11-26T15:52:07.899Z",
+  "date": "2026-12-03",
+  "timestamp": "2026-12-03T05:41:14.817Z",
   "totals": {
-    "tracked": 584,
-    "unchanged": 534,
+    "tracked": 586,
+    "unchanged": 535,
     "updated": 0,
-    "failed": 50
+    "failed": 51
   },
   "updated": [],
   "failed": [
@@ -142,6 +142,10 @@
       "error": "permission denied for function tvtime_update_seasons"
     },
     {
+      "tvmaze_id": 44458,
+      "error": "permission denied for function tvtime_update_seasons"
+    },
+    {
       "tvmaze_id": 2481,
       "error": "permission denied for function tvtime_update_seasons"
     },
@@ -152,10 +156,6 @@
     {
       "tvmaze_id": 68696,
       "error": "permission denied for function tvtime_update_seasons"
-    },
-    {
-      "tvmaze_id": 66815,
-      "error": "Edge Function returned a non-2xx status code"
     },
     {
       "tvmaze_id": 158,
@@ -195,6 +195,10 @@
     },
     {
       "tvmaze_id": 42846,
+      "error": "permission denied for function tvtime_update_seasons"
+    },
+    {
+      "tvmaze_id": 112,
       "error": "permission denied for function tvtime_update_seasons"
     },
     {
