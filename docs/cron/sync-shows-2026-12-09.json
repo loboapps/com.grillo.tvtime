@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-02",
-  "timestamp": "2026-12-02T00:27:40.143Z",
+  "date": "2026-12-09",
+  "timestamp": "2026-12-09T19:38:55.964Z",
   "totals": {
-    "tracked": 586,
-    "unchanged": 535,
+    "tracked": 587,
+    "unchanged": 527,
     "updated": 0,
-    "failed": 51
+    "failed": 60
   },
   "updated": [],
   "failed": [
@@ -59,19 +59,23 @@
     },
     {
       "tvmaze_id": 526,
-      "error": "permission denied for function tvtime_update_seasons"
+      "error": "Edge Function returned a non-2xx status code"
     },
     {
       "tvmaze_id": 795,
-      "error": "permission denied for function tvtime_update_seasons"
+      "error": "Edge Function returned a non-2xx status code"
     },
     {
       "tvmaze_id": 2,
-      "error": "permission denied for function tvtime_update_seasons"
+      "error": "Edge Function returned a non-2xx status code"
     },
     {
       "tvmaze_id": 73,
-      "error": "permission denied for function tvtime_update_seasons"
+      "error": "Edge Function returned a non-2xx status code"
+    },
+    {
+      "tvmaze_id": 483,
+      "error": "Edge Function returned a non-2xx status code"
     },
     {
       "tvmaze_id": 167,
@@ -138,6 +142,10 @@
       "error": "permission denied for function tvtime_update_seasons"
     },
     {
+      "tvmaze_id": 64960,
+      "error": "Edge Function returned a non-2xx status code"
+    },
+    {
       "tvmaze_id": 58846,
       "error": "permission denied for function tvtime_update_seasons"
     },
@@ -162,8 +170,24 @@
       "error": "permission denied for function tvtime_update_seasons"
     },
     {
+      "tvmaze_id": 74443,
+      "error": "Edge Function returned a non-2xx status code"
+    },
+    {
       "tvmaze_id": 171,
-      "error": "permission denied for function tvtime_update_seasons"
+      "error": "Edge Function returned a non-2xx status code"
+    },
+    {
+      "tvmaze_id": 61473,
+      "error": "Edge Function returned a non-2xx status code"
+    },
+    {
+      "tvmaze_id": 53147,
+      "error": "Edge Function returned a non-2xx status code"
+    },
+    {
+      "tvmaze_id": 73415,
+      "error": "Edge Function returned a non-2xx status code"
     },
     {
       "tvmaze_id": 134,
@@ -194,12 +218,24 @@
       "error": "permission denied for function tvtime_update_seasons"
     },
     {
+      "tvmaze_id": 620,
+      "error": "Edge Function returned a non-2xx status code"
+    },
+    {
+      "tvmaze_id": 79383,
+      "error": "Edge Function returned a non-2xx status code"
+    },
+    {
+      "tvmaze_id": 44778,
+      "error": "Edge Function returned a non-2xx status code"
+    },
+    {
       "tvmaze_id": 42846,
       "error": "permission denied for function tvtime_update_seasons"
     },
     {
-      "tvmaze_id": 112,
-      "error": "permission denied for function tvtime_update_seasons"
+      "tvmaze_id": 3321,
+      "error": "Edge Function returned a non-2xx status code"
     },
     {
       "tvmaze_id": 3144,
