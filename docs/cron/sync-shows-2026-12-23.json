@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-16",
-  "timestamp": "2026-12-16T16:25:44.555Z",
+  "date": "2026-12-23",
+  "timestamp": "2026-12-23T12:47:03.132Z",
   "totals": {
-    "tracked": 588,
-    "unchanged": 537,
+    "tracked": 590,
+    "unchanged": 538,
     "updated": 0,
-    "failed": 51
+    "failed": 52
   },
   "updated": [],
   "failed": [
@@ -200,6 +200,10 @@
     {
       "tvmaze_id": 3144,
       "error": "permission denied for function tvtime_update_seasons"
+    },
+    {
+      "tvmaze_id": 87636,
+      "error": "Edge Function returned a non-2xx status code"
     },
     {
       "tvmaze_id": 84190,
